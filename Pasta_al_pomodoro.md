@@ -7,6 +7,7 @@ Molto facile da preparare
 * Spaghetti
 * Salsa di Pomodoro
 * Formaggio grattugiato a volontà
+* foglie di basilico fresco
 
 ## Preparazione:
 
