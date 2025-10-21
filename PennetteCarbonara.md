@@ -5,5 +5,5 @@
 ## Ingredienti:
 * pennette
 * uova
-* pancetta
+* guanciale
 * pepe nere (q.b.)
